@@ -22,6 +22,7 @@ namespace HomeHub
             Temperature = temperature;
             Color = color;
         }
+        //ahoj
     }
      
 }
