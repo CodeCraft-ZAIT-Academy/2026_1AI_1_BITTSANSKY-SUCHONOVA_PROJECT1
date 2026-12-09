@@ -1,0 +1,29 @@
+﻿<Window x:Class="HomeHub.Kitchen"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:HomeHub"
+        mc:Ignorable="d"
+        Title="Kitchen" Height="900" Width="1600">
+    <Grid Background="Black">
+        <ListBox x:Name="lbDevices" FontSize="16" DisplayMemberPath="Device" SelectionChanged="lbDevices_SelectionChanged" Margin="1225,83,44,455" Background="{x:Null}" Foreground="White" BorderBrush="White" />
+        <StackPanel Background="Black" Margin="37,100,1225,0">
+            <Label Content="Status" FontWeight="Bold" FontSize="30" Foreground="White" />
+            <Label x:Name="lblStatus" Content="–" FontSize="30" Foreground="White" Width="278" />
+            <Label Content="Temperature" FontWeight="Bold" FontSize="30" Foreground="White" />
+            <Label x:Name="lblTemperature" Content="–" FontSize="30" Foreground="White" Width="280" />
+            <Label Content="Brightness" FontWeight="Bold" FontSize="30" Foreground="White" />
+            <Label x:Name="lblBrightness" Content="–" FontSize="30" Foreground="White" Width="280" />
+            <Label Content="Color" FontWeight="Bold" FontSize="30" Foreground="White" />
+            <Label x:Name="lblColor" Content="–" FontSize="30" Foreground="White" Width="280" />
+        </StackPanel>
+        <Button Content="Properties" HorizontalAlignment="Left" Margin="1156,747,0,0" VerticalAlignment="Top" Height="63" Width="123" Background="{x:Null}" Foreground="White" BorderBrush="{x:Null}" FontSize="24" Click="properties"/>
+        <Rectangle HorizontalAlignment="Center" Height="736" Stroke="White" VerticalAlignment="Center" Width="665" Cursor="Hand" RadiusX="0" RadiusY="0" StrokeThickness="5"/>
+        <Label Content="Kettle" HorizontalAlignment="Left" Margin="499,737,0,0" VerticalAlignment="Top" FontSize="24" Foreground="White"/>
+        <Label Content="Kitchen" HorizontalAlignment="Left" Margin="1382,6,0,0" VerticalAlignment="Top" FontSize="50" Foreground="White"/>
+        <Rectangle HorizontalAlignment="Left" Height="398"  Margin="22,86,0,0" Stroke="White" VerticalAlignment="Top" Width="324" StrokeThickness="5"/>
+        <Rectangle HorizontalAlignment="Left" Height="85"  Margin="22,10,0,0" Stroke="White" VerticalAlignment="Top" Width="324" StrokeThickness="5"/>
+        <Label Content="Properties" HorizontalAlignment="Left" Margin="37,6,0,0" VerticalAlignment="Top" FontSize="50" Foreground="White"/>
+    </Grid>
+</Window>

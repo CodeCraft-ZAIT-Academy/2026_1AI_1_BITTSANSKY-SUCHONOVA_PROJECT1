@@ -1,0 +1,28 @@
+﻿<Window x:Class="HomeHub.bedroom"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:HomeHub"
+        mc:Ignorable="d"
+        Title="bedroom" Height="900" Width="1600">
+    <Grid Background="Black" HorizontalAlignment="Left" Width="1600">
+        <ListBox x:Name="lbDevices" FontSize="16" DisplayMemberPath="Device" SelectionChanged="lbDevices_SelectionChanged" Margin="1225,83,44,455" Background="{x:Null}" Foreground="White" BorderBrush="White" />
+        <StackPanel Background="Black" Margin="0,0,1275,0">
+            <Label Content="Status" FontWeight="Bold" FontSize="30" Foreground="White" />
+            <Label x:Name="lblStatus" Content="–" FontSize="30" Foreground="White" Width="278" />
+            <Label Content="Brightness" FontWeight="Bold" FontSize="30" Foreground="White" />
+            <Label x:Name="lblBrightness" Content="–" FontSize="30" Foreground="White" Width="281" />
+            <Label Content="Temperature" FontWeight="Bold" FontSize="30" Foreground="White" />
+            <Label x:Name="lblTemperature" Content="–" FontSize="30" Foreground="White" Width="280" />
+            <Label Content="Color (if supported)" FontWeight="Bold" FontSize="30" Foreground="White" />
+            <Label x:Name="lblColor" Content="–" FontSize="30" Foreground="White" Width="283" />
+        </StackPanel>
+        <Rectangle HorizontalAlignment="Left" Height="792" Stroke="White" VerticalAlignment="Center" Width="518" Cursor="Hand" StrokeThickness="5" Margin="541,0,0,0"/>
+        <Button Content="Properties" HorizontalAlignment="Left" Margin="1109,775,0,0" VerticalAlignment="Top" Height="63" Width="123" Background="{x:Null}" Foreground="White" BorderBrush="{x:Null}" FontSize="24" Click="PropertiesButton"/>
+        <Label Content="LightBulb1" HorizontalAlignment="Left" Margin="557,758,0,0" VerticalAlignment="Top" Height="48" Width="132" Foreground="White" FontSize="24"/>
+        <Label Content="LightSwitch" HorizontalAlignment="Left" Margin="913,201,0,0" VerticalAlignment="Top" Height="48" Width="132" Foreground="White" FontSize="24"/>
+        <Label Content="Blinds" HorizontalAlignment="Center" Margin="0,59,0,0" VerticalAlignment="Top" Height="48" Width="75" Foreground="White" FontSize="24"/>
+        <Label Content="Bedroom" HorizontalAlignment="Left" Margin="1351,10,0,0" VerticalAlignment="Top" Foreground="White" FontSize="50" Height="94" Width="239"/>
+    </Grid>
+</Window>

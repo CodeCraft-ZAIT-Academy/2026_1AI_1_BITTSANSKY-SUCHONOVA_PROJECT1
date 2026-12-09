@@ -1,0 +1,55 @@
+﻿<Window x:Class="HomeHub.PropertiesWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:HomeHub"
+        mc:Ignorable="d"
+        Title="PropertiesWindow" Height="530" Width="800">
+    <Grid Background="Black">
+
+        <StackPanel Background="Black" Margin="0,0,488,0">
+            <Label Content="Status" FontWeight="Bold" FontSize="30" Foreground="White" />
+            <Label x:Name="lblStatus" Content="–" FontSize="30" Foreground="White" Width="278" />
+            <Label Content="Brightness" FontWeight="Bold" FontSize="30" Foreground="White" />
+            <Label x:Name="lblBrightness" Content="–" FontSize="30" Foreground="White" Width="281" />
+            <Label Content="Temperature" FontWeight="Bold" FontSize="30" Foreground="White" />
+            <Label x:Name="lblTemperature" Content="–" FontSize="30" Foreground="White" Width="280" />
+            <Label Content="Color (if supported)" FontWeight="Bold" FontSize="30" Foreground="White" />
+            <Label x:Name="lblColor" Content="–" FontSize="30" Foreground="White" Width="283" />
+            <!--<SelectionChanged="lbHouse_SelectionChanged" Margin="173,0,113,96" />-->
+
+        </StackPanel>
+        <Button Content="On" HorizontalAlignment="Left" Margin="403,38,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.5,0.5" Height="49" Width="108" FontSize="24" Foreground="White" BorderBrush="{x:Null}" Background="{x:Null}" Click="OnButton">
+            <Button.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-0.235"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Button.RenderTransform>
+        </Button>
+        <Button Content="Off" HorizontalAlignment="Left" Margin="528,39,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.5,0.5" Height="49" Width="108" FontSize="24" Foreground="White" BorderBrush="{x:Null}" Background="{x:Null}" Click="OffButton">
+            <Button.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-0.235"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Button.RenderTransform>
+        </Button>
+        <TextBox x:Name="txtbrightness" Margin="416,162,199,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Height="44" FontSize="18" Foreground="#FF888888" SelectionTextBrush="{x:Null}" BorderBrush="White" Background="{x:Null}"/>
+        <TextBox x:Name="txttemperature" HorizontalAlignment="Left" Margin="416,253,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="185" Height="42" FontSize="18" Foreground="#FF888888" SelectionTextBrush="{x:Null}" BorderBrush="White" Background="{x:Null}"/>
+        <ComboBox x:Name="cmbColor" HorizontalAlignment="Left" Margin="416,356,0,0" VerticalAlignment="Top" Width="208" Height="35" Background="{x:Null}" BorderBrush="{x:Null}" Foreground="Black" Cursor="Hand" IsSynchronizedWithCurrentItem="False">
+            <ComboBoxItem Content="Blue" FontSize="20"/>
+            <ComboBoxItem Content="Red" FontSize="20"/>
+            <ComboBoxItem Content="Green" FontSize="20"/>
+            <ComboBoxItem Content="White" FontSize="20"/>
+        </ComboBox>
+        <Label Content="Enter Brightness" HorizontalAlignment="Left" Margin="416,115,0,0" VerticalAlignment="Top" Foreground="White" Width="194" FontSize="24"/>
+        <Label Content="Enter Temperature" HorizontalAlignment="Left" Margin="416,206,0,0" VerticalAlignment="Top" Foreground="White" Width="208" FontSize="24"/>
+        <Button Content="Apply" HorizontalAlignment="Left" Margin="677,431,0,0" VerticalAlignment="Top" Height="35" Width="71" Click="ApplyButton" Background="{x:Null}" Foreground="White" BorderBrush="{x:Null}" FontSize="24"/>
+    </Grid>
+</Window>
