@@ -20,10 +20,11 @@
         </StackPanel>
         <Button Content="Properties" HorizontalAlignment="Left" Margin="1156,747,0,0" VerticalAlignment="Top" Height="63" Width="123" Background="{x:Null}" Foreground="White" BorderBrush="{x:Null}" FontSize="24" Click="properties"/>
         <Rectangle HorizontalAlignment="Center" Height="736" Stroke="White" VerticalAlignment="Center" Width="665" Cursor="Hand" RadiusX="0" RadiusY="0" StrokeThickness="5"/>
-        <Label Content="Kettle" HorizontalAlignment="Left" Margin="499,737,0,0" VerticalAlignment="Top" FontSize="24" Foreground="White"/>
+        <Label Content="Kettle" HorizontalAlignment="Left" Margin="502,748,0,0" VerticalAlignment="Top" FontSize="24" Foreground="White"/>
         <Label Content="Kitchen" HorizontalAlignment="Left" Margin="1382,6,0,0" VerticalAlignment="Top" FontSize="50" Foreground="White"/>
         <Rectangle HorizontalAlignment="Left" Height="398"  Margin="22,86,0,0" Stroke="White" VerticalAlignment="Top" Width="324" StrokeThickness="5"/>
         <Rectangle HorizontalAlignment="Left" Height="85"  Margin="22,10,0,0" Stroke="White" VerticalAlignment="Top" Width="324" StrokeThickness="5"/>
         <Label Content="Properties" HorizontalAlignment="Left" Margin="37,6,0,0" VerticalAlignment="Top" FontSize="50" Foreground="White"/>
+        <Button Content="Kettle" HorizontalAlignment="Left" Margin="488,747,0,0" VerticalAlignment="Top" Height="42" Width="99" FontSize="24" Background="{x:Null}" Foreground="White" BorderBrush="{x:Null}" Click="Kettle_Click"/>
     </Grid>
 </Window>

@@ -54,6 +54,22 @@ namespace HomeHub
                 lblBrightness.Content = h.Brightness + " %";
                 lblColor.Content = h.Color;
             }
-        }        
+        }
+
+        private void Kettle_Click(object sender, RoutedEventArgs e)
+        {
+            PropertiesWindow window = new PropertiesWindow();
+            window.Owner = this;
+
+            bool? vysledok = window.ShowDialog();
+
+            if (vysledok == true)
+            {
+                lblStatus.Content = window.State;
+                lblTemperature.Content = window.Temperature;
+                lblBrightness.Content = window.Brightness;
+                lblColor.Content = window.Color;
+            }
+        }
     }
 }

@@ -8,7 +8,7 @@
         Title="bedroom" Height="900" Width="1600">
     <Grid Background="Black" HorizontalAlignment="Left" Width="1600">
         <ListBox x:Name="lbDevices" FontSize="16" DisplayMemberPath="Device" SelectionChanged="lbDevices_SelectionChanged" Margin="1225,83,44,455" Background="{x:Null}" Foreground="White" BorderBrush="White" />
-        <StackPanel Background="Black" Margin="0,0,1275,0">
+        <StackPanel Background="Black" Margin="36,90,1239,-91">
             <Label Content="Status" FontWeight="Bold" FontSize="30" Foreground="White" />
             <Label x:Name="lblStatus" Content="–" FontSize="30" Foreground="White" Width="278" />
             <Label Content="Brightness" FontWeight="Bold" FontSize="30" Foreground="White" />
@@ -24,5 +24,8 @@
         <Label Content="LightSwitch" HorizontalAlignment="Left" Margin="913,201,0,0" VerticalAlignment="Top" Height="48" Width="132" Foreground="White" FontSize="24"/>
         <Label Content="Blinds" HorizontalAlignment="Center" Margin="0,59,0,0" VerticalAlignment="Top" Height="48" Width="75" Foreground="White" FontSize="24"/>
         <Label Content="Bedroom" HorizontalAlignment="Left" Margin="1351,10,0,0" VerticalAlignment="Top" Foreground="White" FontSize="50" Height="94" Width="239"/>
+        <Rectangle HorizontalAlignment="Left" Height="398"  Margin="24,90,0,0" Stroke="White" VerticalAlignment="Top" Width="324" StrokeThickness="5"/>
+        <Rectangle HorizontalAlignment="Left" Height="86"  Margin="24,14,0,0" Stroke="White" VerticalAlignment="Top" Width="324" StrokeThickness="5"/>
+        <Label Content="Properties" HorizontalAlignment="Left" Margin="37,6,0,0" VerticalAlignment="Top" FontSize="50" Foreground="White"/>
     </Grid>
 </Window>
